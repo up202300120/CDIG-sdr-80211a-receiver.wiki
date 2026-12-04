@@ -1,7 +1,5 @@
 # CDIG 802.11 OFDM receiver
 
-This GitHub wiki was first published on 4 December 2026. Its weekly notes reconstruct earlier repository activity from source commits. Dates identify the underlying source changes.
-
 ## Progress
 
 - [Week 1 · Legacy OFDM](https://github.com/up202300120/CDIG-sdr-80211a-receiver/wiki/Week-1) · 2 November
