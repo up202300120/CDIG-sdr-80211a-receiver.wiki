@@ -17,3 +17,4 @@
 ## Design
 
 - [Receiver theory](https://github.com/up202300120/CDIG-sdr-80211a-receiver/wiki/Receiver-Theory)
+- [Known-Frame Loss Monitor](https://github.com/up202300120/CDIG-sdr-80211a-receiver/wiki/Known-Frame-Loss-Monitor)
